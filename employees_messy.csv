@@ -1,0 +1,11 @@
+employee_id,name,age,salary,department,hire_date
+1,  John Doe  ,25.0,50000,Engineering,2023-01-15
+2,Jane Smith,,60000,Marketing,2023-03-20
+3,  Bob Johnson,35.0,N/A,Engineering,2022-11-10
+4,Alice Brown  ,28.0,55000,Sales,2023-06-01
+5,Charlie Wilson,42.0,75000,,2021-08-15
+6,,30.0,65000,Engineering,2023-02-14
+7,Diana Prince,,70000,HR,2022-09-30
+8,Eve Adams,45.0,MISSING,Finance,2021-12-05
+9,  Frank Miller  ,33.0,58000,Sales,2023-04-18
+10,Grace Lee,29.0,62000,Marketing,2022-07-22
